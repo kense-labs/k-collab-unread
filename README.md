@@ -1,6 +1,6 @@
 # k-collab-unread
 
-K1911 · 未读游标 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1911 · 未读游标 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 单调未读游标推进器，保证已读水位绝不倒退且不超过频道最新消息号，离线过期已读回执不得回滚未读计数。
 
@@ -11,7 +11,7 @@ K1911 · 未读游标 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import collab_unread;`：
 
 ```sh
-k add kense-labs/k-collab-unread --version "^0.1.0"
+k add kense-labs/k-collab-unread --version "^0.1.1"
 k lock
 k audit
 ```
