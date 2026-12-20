@@ -1,4 +1,4 @@
-namespace core;
+namespace collab_unread_core;
 
 import std;
 
