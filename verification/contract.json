@@ -1,0 +1,8 @@
+{
+  "scope": "单调未读游标推进器，保证已读水位绝不倒退且不超过频道最新消息号，离线过期已读回执不得回滚未读计数。",
+  "domain": "当前游标、目标游标与最新序号共 16 组未读游标验证。",
+  "mutant": [
+    "    if target_seq < cur.read_seq || target_seq > cur.latest_seq {",
+    "    if target_seq > cur.latest_seq {"
+  ]
+}
