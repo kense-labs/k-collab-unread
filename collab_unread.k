@@ -15,12 +15,12 @@ struct MarkReadResult {
     unread_left: i64  = 0,
 }
 
-fn unread_diagnostic(rc: i64) -> const u8[:] {
+inline fn unread_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "cursor_regression_or_beyond_latest";
 }
 
-fn mark_read(cur: ReadCursor&, target_seq: i64) -> MarkReadResult {
+inline fn mark_read(cur: ReadCursor&, target_seq: i64) -> MarkReadResult {
     if target_seq < cur.read_seq || target_seq > cur.latest_seq {
         return MarkReadResult { ok: false, rc: 1, read_seq: cur.read_seq, unread_left: collab_unread_core::calc_unread(cur.latest_seq, cur.read_seq) };
     }
